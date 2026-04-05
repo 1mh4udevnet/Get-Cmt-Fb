@@ -1,0 +1,12 @@
+2026/04/05-20:25:19.962 4498 Reusing MANIFEST C:\Users\trung\OneDrive\Desktop\FB Get CMT Live\fb_profile\Default\IndexedDB\https_www.facebook.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/05-20:25:19.963 4498 Recovering log #6
+2026/04/05-20:25:19.991 4498 Reusing old log C:\Users\trung\OneDrive\Desktop\FB Get CMT Live\fb_profile\Default\IndexedDB\https_www.facebook.com_0.indexeddb.leveldb/000006.log 
+2026/04/05-21:12:33.906 4948 Level-0 table #11: started
+2026/04/05-21:12:33.927 4948 Level-0 table #11: 1955665 bytes OK
+2026/04/05-21:12:33.928 4948 Delete type=0 #6
+2026/04/05-21:13:22.419 4948 Compacting 1@1 + 1@2 files
+2026/04/05-21:13:22.428 4948 Generated table #12@1: 3842 keys, 160226 bytes
+2026/04/05-21:13:22.428 4948 Compacted 1@1 + 1@2 files => 160226 bytes
+2026/04/05-21:13:22.429 4948 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/04/05-21:13:22.429 4948 Delete type=2 #8
+2026/04/05-21:13:22.430 4948 Delete type=2 #11
